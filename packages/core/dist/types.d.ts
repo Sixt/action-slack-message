@@ -27,6 +27,14 @@ export interface PostMessageResult {
     ts: string;
     channel: string;
 }
+/** Replaces a message the token's bot posted, found by the `channel` and `ts` that `postMessage` returned. */
+export interface UpdateMessageOptions {
+    token: string;
+    channel: string;
+    ts: string;
+    text: string;
+    blocks?: SlackBlock[];
+}
 export interface ComposeOptions {
     header?: string;
     text?: string;

@@ -1,6 +1,6 @@
 "use strict";
 Object.defineProperty(exports, "__esModule", { value: true });
-exports.injectMention = exports.mention = exports.iconForStatus = exports.contextFooter = exports.link = exports.field = exports.divider = exports.buttons = exports.changelog = exports.section = exports.header = exports.compose = void 0;
+exports.updateMessage = exports.injectMention = exports.mention = exports.iconForStatus = exports.contextFooter = exports.link = exports.field = exports.divider = exports.buttons = exports.changelog = exports.section = exports.header = exports.compose = void 0;
 var blocks_1 = require("./blocks");
 Object.defineProperty(exports, "compose", { enumerable: true, get: function () { return blocks_1.compose; } });
 Object.defineProperty(exports, "header", { enumerable: true, get: function () { return blocks_1.header; } });
@@ -16,3 +16,5 @@ Object.defineProperty(exports, "mention", { enumerable: true, get: function () {
 Object.defineProperty(exports, "injectMention", { enumerable: true, get: function () { return blocks_1.injectMention; } });
 var post_message_1 = require("./post-message");
 Object.defineProperty(exports, "postMessage", { enumerable: true, get: function () { return post_message_1.postMessage; } });
+var update_message_1 = require("./update-message");
+Object.defineProperty(exports, "updateMessage", { enumerable: true, get: function () { return update_message_1.updateMessage; } });
